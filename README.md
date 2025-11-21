@@ -1,1 +1,19 @@
-# RAG
+# RAG app
+
+RAG app for Question Answering.
+
+## Requirements
+
+- Python 3.8 or later
+
+#### Install Python 
+
+1) Create a new environment using the following command:
+```bash
+$ conda create -n mini-rag-app python=3.8
+```
+
+2) Activate the environment:
+```bash
+$ conda activate mini-rag-app
+```
