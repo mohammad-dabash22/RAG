@@ -24,3 +24,18 @@ $ conda activate mini-rag-app
 ```bash
 export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
 ```
+
+## Instalation
+
+### Install the required packages
+
+```bash
+$ pip install -r requirements.txt
+```
+
+### Setup the environment variables 
+
+```bash
+$ cp .env.example .env
+```
+Set your environment variables in the `.env` file. Like `GROQ_API_KEY` value.
