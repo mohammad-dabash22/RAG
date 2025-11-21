@@ -1,0 +1,49 @@
+{
+	"info": {
+		"_postman_id": "d1a7f3cd-7d49-421a-a19a-7583803d4135",
+		"name": "rag-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50263854",
+		"_collection_link": "https://dabashmohammad1-5770799.postman.co/workspace/Mohammad-Dabash's-Workspace~7a177adf-25fa-4ead-8a96-c6f36405d558/collection/50263854-d1a7f3cd-7d49-421a-a19a-7583803d4135?action=share&source=collection_link&creator=50263854"
+	},
+	"item": [
+		{
+			"name": "welcome-request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "api",
+			"value": ""
+		}
+	]
+}
