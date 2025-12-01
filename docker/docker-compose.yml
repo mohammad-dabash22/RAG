@@ -1,0 +1,19 @@
+services:
+  mongodb:
+    image: mongo:7-jammy
+
+    container_name: mongodb # name of the container
+
+    ports:
+      - "27007:27017" # host:container
+
+    volumes:
+      - ./mongodb:/data/db # where to store the data
+
+    networks:
+      - backend
+
+    restart: always
+
+networks:
+  backend:
