@@ -22,10 +22,11 @@ class OpenAIProvider(LLMInterface):
         self.embedding_size = None
 
         self.client = OpenAI(
-            api_key=api_key, 
-            api_base=api_url
+            api_key=self.api_key, 
+            base_url=self.api_url if self.ap_url and len(self.api_url) else None
             )
 
+        self.enums = OpenAIEnums
         self.logger = logging.getLogger(__name__)
     # set generation model 
     # just in case I want to change it later (during the conversation -or the runtime in other words- )

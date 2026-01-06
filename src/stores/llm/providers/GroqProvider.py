@@ -25,6 +25,7 @@ class GroqProvider(LLMInterface):
 
         self.client = Groq(api_key=api_key)
 
+        self.enums = GroqEnums
         self.logger = logging.getLogger(__name__)
     
     def set_generation_model(self, model_id: str):
@@ -55,7 +56,7 @@ class GroqProvider(LLMInterface):
             self.logger.error("Generation model is not initialized")
             return None
 
-        max_output_tokens = max_output_tokens if max_output_tokens else self.default_output_max_tokens
+        max_output_tokens = max_output_tokens if max_output_tokens else self.default_output_max_characters
         temperature = temperature if temperature else self.default_temperature
 
         chat_history.append(

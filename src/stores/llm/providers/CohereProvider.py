@@ -24,6 +24,7 @@ class CohereProvider(LLMInterface):
 
         self.client = Cohere(api_key=api_key)
 
+        self.enums = CohereEnums
         self.logger = logging.getLogger(__name__)
 
 
