@@ -4,6 +4,7 @@ class LLMEnums(Enum):
 
     OPENAI = "OPENAI" # same as in env file
     COHERE = "COHERE" # same as in env file
+    GROQ = "GROQ" # same as in env file
 
 
 class OpenAIEnums(Enum):
@@ -19,6 +20,11 @@ class CohereEnums(Enum):
     DOCUMENT = "search_document"
     QUERY = "search_query"
 
-class DocumentEnum(Enum):
+class GroqEnums(Enum):
+    SYSTEM = "system"
+    USER = "user"
+    ASSISTANT = "assistant"
+
+class DocumentTypeEnum(Enum):
     DOCUMENT = "document"
     QUERY = "query"

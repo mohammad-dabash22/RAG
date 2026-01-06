@@ -1,6 +1,6 @@
 from ..LLMInterface import LLMInterface
-from ..LLMEnums import CohereEnums, DocumentEnum
-from cohere import Cohere
+from ..LLMEnums import CohereEnums, DocumentTypeEnum
+from cohere import Client as Cohere
 import logging
 
 

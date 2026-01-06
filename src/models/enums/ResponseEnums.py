@@ -11,4 +11,9 @@ class ResponseSignal(Enum):
     PROCESSING_SUCCESS = "Processing successful"
     FILE_ID_ERROR = "No File id found with this ID"
     NO_FILES_ERROR = "No files found"
-    
+    PROJECT_NOT_FOUND_ERROR = "Project not found"
+    INSERT_INTO_VECTORDB_FAILED = "Insert into vector db failed"
+    INSERT_INTO_VECTORDB_SUCCESS = "Insert into vector db successful"
+    VECTORDB_COLLECTION_RETRIEVED = "Vector db collection retrieved"
+    VECTORDB_SEARCH_ERROR = "Vector db search error"
+    VECTORDB_SEARCH_SUCCESS = "Vector db search successful"

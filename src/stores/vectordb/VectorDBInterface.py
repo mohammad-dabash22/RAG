@@ -1,8 +1,9 @@
 from abc import ABC, abstractmethod
 from typing import List
+from models.db_schemas import RetrievedDocument
 
 class VectorDBInterface(ABC):
-    
+
     @abstractmethod
     def connect(self):
         pass
@@ -10,9 +11,9 @@ class VectorDBInterface(ABC):
     @abstractmethod
     def disconnect(self):
         pass
-    
+
     @abstractmethod
-    def is_collection_exists(self, collection_name: str) -> bool:
+    def is_collection_existed(self, collection_name: str) -> bool:
         pass
 
     @abstractmethod
@@ -28,11 +29,11 @@ class VectorDBInterface(ABC):
         pass
 
     @abstractmethod
-    def create_collection(self, collection_name: str,
-                          embedding_size: int,
-                          do_reset: bool = False):
+    def create_collection(self, collection_name: str, 
+                                embedding_size: int,
+                                do_reset: bool = False):
         pass
-    
+
     @abstractmethod
     def insert_one(self, collection_name: str, text: str, vector: list,
                          metadata: dict = None, 
@@ -46,5 +47,5 @@ class VectorDBInterface(ABC):
         pass
 
     @abstractmethod
-    def search_by_vector(self, collection_name: str, vector: list, limit: int):
+    def search_by_vector(self, collection_name: str, vector: list, limit: int) -> List[RetrievedDocument]:
         pass

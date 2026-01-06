@@ -1,5 +1,5 @@
 from .LLMEnums import LLMEnums
-from .providers import OpenAIProvider, CohereProvider
+from .providers import OpenAIProvider, CohereProvider, GroqProvider
 
 class LLMProviderFactory:
     def __init__(self, config: dict):
@@ -18,6 +18,13 @@ class LLMProviderFactory:
         if provider == LLMEnums.COHERE.value:
             return CohereProvider(
                 api_key = self.config.COHERE_API_KEY,
+                default_input_max_characters= self.config.INPUT_DAFAULT_MAX_CHARACTERS,
+                default_output_max_characters= self.config.INPUT_DAFAULT_MAX_CHARACTERS,
+                default_temperature= self.config.GENERATION_DAFAULT_TEMPERATURE)
+        
+        if provider == LLMEnums.GROQ.value:
+            return GroqProvider(
+                api_key = self.config.GROQ_API_KEY,
                 default_input_max_characters= self.config.INPUT_DAFAULT_MAX_CHARACTERS,
                 default_output_max_characters= self.config.INPUT_DAFAULT_MAX_CHARACTERS,
                 default_temperature= self.config.GENERATION_DAFAULT_TEMPERATURE)
