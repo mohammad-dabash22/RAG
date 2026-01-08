@@ -121,7 +121,9 @@ class NLPController(BaseController):
             for idx, doc in enumerate(retrieved_docs)
         ])
 
-        footer_prompt = self.template_parser.get("rag", "footer_prompt")
+        footer_prompt = self.template_parser.get("rag", "footer_prompt", {
+            "query": query
+        })
 
         # Step 3: Construct Generation Client Prompts
         chat_history = [
